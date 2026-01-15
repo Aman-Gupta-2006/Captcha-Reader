@@ -29,10 +29,10 @@ This project demonstrates how to download, preprocess, and solve a CAPTCHA image
 ### Usage
 1. Run the script:
    ```bash
-   node abc.js
+   node captchaReader.js
    ```
 2. The script will:
-   - Download a CAPTCHA image (from a base64 string in this demo)
+   - Download a CAPTCHA image (from a base64 string)
    - Preprocess the image and save it as `captcha_preprocessed.jpg`
    - Use OCR to extract and print the CAPTCHA text
 
